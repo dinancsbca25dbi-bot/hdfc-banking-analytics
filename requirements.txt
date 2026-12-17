@@ -10,3 +10,7 @@ jupyter>=1.1,<2
 ipykernel>=6.29,<8
 SQLAlchemy>=2.0,<3
 PyMySQL>=1.1,<2
+
+# Dashboard
+streamlit>=1.42
+plotly>=5.20
